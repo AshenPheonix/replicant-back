@@ -36,7 +36,7 @@ export class UserService {
     }
 
     findOneById(id: number) {
-        return `This action returns a #${id} user`;
+        return this.userRepository.findOneBy({ id });
     }
 
     findOneByName(user: string): boolean {

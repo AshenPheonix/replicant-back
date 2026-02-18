@@ -9,6 +9,7 @@ import { ServerModule } from './server/server.module';
 import { Server } from './server/entities/server.entity';
 import { BoardModule } from './board/board.module';
 import { MessageModule } from './message/message.module';
+import { CallModule } from './call/call.module';
 
 @Module({
     imports: [
@@ -32,6 +33,7 @@ import { MessageModule } from './message/message.module';
         ServerModule,
         BoardModule,
         MessageModule,
+        CallModule,
     ],
     controllers: [AppController],
     providers: [AppService],
